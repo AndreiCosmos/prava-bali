@@ -65,7 +65,7 @@ nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);ma
 .sub .row:first-child{border-top:0;background:var(--sea2);font-weight:700}
 .bar{height:10px;border-radius:5px;background:var(--sun)}
 .note{font-size:14px;color:var(--soft)}
-@media(max-width:760px){.cats{grid-template-columns:1fr}.sub .row{grid-template-columns:70px minmax(0,1fr)}.sub .row>:nth-child(3){grid-column:1/-1}.cat{grid-template-columns:1fr}.badge{width:64px;height:64px;font-size:26px}}
+@media(max-width:760px){.cats{grid-template-columns:1fr}.sub .row:first-child{display:none}.sub .row{grid-template-columns:70px minmax(0,1fr)}.sub .row>:nth-child(3){grid-column:1/-1}.cat{grid-template-columns:1fr}.badge{width:64px;height:64px;font-size:26px}}
 /* why */
 .alt-bg{background:var(--sea2)}
 .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
@@ -318,7 +318,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1p
     <div class="tag">
       <span class="ru">Стоимость оформления</span><span class="en">Service price</span>
       <span class="amt">2 200 000 IDR</span>
-      <span class="per"><span class="ru">за каждую категорию. Обе категории (C и A): 4 400 000 IDR.</span><span class="en">per class. Both classes (C and A): IDR 4,400,000.</span></span>
+      <span class="per"><span class="ru">за каждую категорию. Обе категории (C и A): 4 100 000 IDR.</span><span class="en">per class. Both classes (C and A): IDR 4,100,000.</span></span>
       <hr>
       <div class="pay">
         <div><b><span class="ru">Наличными</span><span class="en">Cash</span></b><br><span class="ru">Оплата на месте в 11:00.</span><span class="en">Paid on site at 11:00.</span></div>
@@ -416,7 +416,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1p
     ru:{name:'Укажите имя',phone:'Укажите телефон или WhatsApp',height:'Укажите рост',address:'Укажите адрес на Бали',date:'Выберите дату визита',passport:'Добавьте фото паспорта',big:'Файл больше 10 МБ, уменьшите фото',consent:'Нужно согласие на обработку данных',email:'Проверьте email'},
     en:{name:'Enter your name',phone:'Enter a phone or WhatsApp number',height:'Enter your height',address:'Enter your Bali address',date:'Pick a visit date',passport:'Add a passport photo',big:'File is over 10 MB, please use a smaller photo',consent:'Please agree to data processing',email:'Check your email'}
   };
-  const SUM = {ru:{C:'2 200 000 IDR',A:'2 200 000 IDR','C+A':'4 400 000 IDR'},en:{C:'IDR 2,200,000',A:'IDR 2,200,000','C+A':'IDR 4,400,000'}};
+  const SUM = {ru:{C:'2 200 000 IDR',A:'2 200 000 IDR','C+A':'4 100 000 IDR'},en:{C:'IDR 2,200,000',A:'IDR 2,200,000','C+A':'IDR 4,100,000'}};
   let lang = 'ru';
   const setLang = l => {
     lang = l;
