@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Права на Бали</title>
-<meta name="claude:search" content="Двуязычный сайт (русский и английский) об оформлении индонезийских водительских прав SIM C для скутеров и SIM A для автомобилей на Бали. Объясняет категории, статус прав, где они действуют, как проходит визит в отдел выдачи прав и сколько это стоит. Внизу форма заявки с загрузкой фото паспорта, выбором категории, даты и времени визита, которая отправляет заявку на почту. Иллюстрация закатного Бали со скутером и храмовыми воротами.">
+<meta name="claude:search" content="Двуязычный сайт (русский и английский) об оформлении индонезийских водительских прав SIM C для скутеров и SIM A для автомобилей на Бали. Объясняет категории, что свои права не нужны, статус прав, где они действуют, как проходит визит в отдел выдачи прав и сколько это стоит. Внизу форма заявки с загрузкой фото паспорта, выбором категории, даты и времени визита, которая отправляет заявку на почту. Иллюстрация закатного Бали со скутером и храмовыми воротами.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230e5e6f%27/%3E%3Ccircle cx=%2744%27 cy=%2722%27 r=%2710%27 fill=%27%23ffd84d%27/%3E%3Ctext x=%2712%27 y=%2752%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2730%27 fill=%27%23fff%27%3EC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +46,8 @@ nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);ma
 .hero .txt{padding-bottom:clamp(28px,4vw,56px)}
 .cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:#fff;color:#0b4c5a;font-weight:700;text-decoration:none;font-size:17px;border:0;cursor:pointer}
 .cta:hover{background:#fff1e9}
-.cta.alt{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7);margin-left:8px}
+.cta.alt{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
 .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0 0;padding:0;list-style:none;font-weight:600}
 .facts li{display:flex;gap:8px;align-items:center}
 .facts li::before{content:"";width:9px;height:9px;border-radius:50%;background:#ffd84d;flex:none}
@@ -164,10 +165,11 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1p
     <div class="txt">
       <h1><span class="ru">Индонезийские права на Бали</span><span class="en">Indonesian driving licence in Bali</span></h1>
       <p class="lead"><span class="ru">Категория C для скутеров и мотоциклов, категория A для машин. Один визит в отдел выдачи прав, около часа, права на руках в тот же день.</span><span class="en">Class C for scooters and motorbikes, class A for cars. One visit to the licensing office, about an hour, licence in hand the same day.</span></p>
-      <a class="cta" href="#apply"><span class="ru">Оставить заявку</span><span class="en">Apply now</span></a><a class="cta alt" href="#how"><span class="ru">Как это работает</span><span class="en">How it works</span></a>
+      <div class="btns"><a class="cta" href="#apply"><span class="ru">Оставить заявку</span><span class="en">Apply now</span></a><a class="cta alt" href="#how"><span class="ru">Как это работает</span><span class="en">How it works</span></a></div>
       <ul class="facts">
         <li><span class="ru">Официальная пластиковая карта SIM</span><span class="en">Official plastic SIM card</span></li>
         <li><span class="ru">Действуют по всей Индонезии</span><span class="en">Valid across Indonesia</span></li>
+        <li><span class="ru">Свои права не нужны</span><span class="en">No home licence needed</span></li>
         <li><span class="ru">Сопровождение на русском</span><span class="en">Support in Russian and English</span></li>
       </ul>
     </div>
@@ -273,7 +275,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1p
     <div class="why">
       <div><span class="big"><span class="ru">до 1 млн IDR</span><span class="en">up to IDR 1M</span></span><span class="ru">штраф за езду без прав, или арест до 4 месяцев (статья 281). Если права есть, но не с собой, штраф до 250 000 IDR (статья 288).</span><span class="en">fine for riding without a licence, or up to 4 months' detention (Article 281). Having one but not carrying it: up to IDR 250,000 (Article 288).</span></div>
       <div><span class="big"><span class="ru">Страховка</span><span class="en">Insurance</span></span><span class="ru">Туристические полисы часто отказывают в выплате после ДТП, если у водителя не было действующих прав нужной категории. Проверьте условия своего полиса.</span><span class="en">Travel insurers often refuse to pay after a crash if the rider had no valid licence for that class. Check your own policy terms.</span></div>
-      <div><span class="big"><span class="ru">Нет категории A?</span><span class="en">No bike class?</span></span><span class="ru">Если в российских правах только B, то ни они, ни международное удостоверение не дают права ездить на скутере. SIM C решает это за один визит.</span><span class="en">If your home licence has only the car class, neither it nor an IDP lets you ride a scooter here. SIM C fixes that in one visit.</span></div>
+      <div><span class="big"><span class="ru">Своих прав нет?</span><span class="en">No licence at all?</span></span><span class="ru">Не страшно. Для индонезийских прав не нужны российские права или МВУ: только паспорт, фото и отпечатки пальцев. Получить можно и на скутер, и на машину, даже если прав у вас нет вообще.</span><span class="en">No problem. Indonesian licences don't require your home licence or an IDP: just your passport, a photo and fingerprints. You can get one for a scooter or a car even if you've never had a licence.</span></div>
     </div>
   </div>
 </section>
@@ -332,6 +334,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1p
         <li><span class="ru">Любой адрес проживания на Бали</span><span class="en">Any place you're staying in Bali</span></li>
         <li><span class="ru">Нужная категория: C, A или обе</span><span class="en">The class you need: C, A or both</span></li>
         <li><span class="ru">Оригинал паспорта в день визита</span><span class="en">Your original passport on the day</span></li>
+        <li><span class="ru">Российские права и МВУ не нужны: фото и отпечатки сделают на месте</span><span class="en">No home licence or IDP needed: photo and fingerprints are taken on site</span></li>
       </ul>
     </div>
   </div>
@@ -340,6 +343,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1p
 <section class="band alt-bg" id="faq">
   <div class="wrap">
     <h2>FAQ</h2>
+    <details><summary><span class="ru">Нужны ли мои российские права?</span><span class="en">Do I need my home licence?</span></summary><p><span class="ru">Нет. Нужен только паспорт, а фото и отпечатки пальцев сделают на месте. Права можно получить, даже если у вас никогда не было прав, и на скутер, и на машину.</span><span class="en">No. You only need your passport; the photo and fingerprints are taken on site. You can get a licence for a scooter or a car even if you've never held one.</span></p></details>
     <details><summary><span class="ru">Можно ли просто ездить по международному удостоверению?</span><span class="en">Can I just ride on an International Driving Permit?</span></summary><p><span class="ru">Да, если у вас есть национальные права с открытой категорией A и к ним международное удостоверение. Если в правах только B, ездить на скутере по ним нельзя.</span><span class="en">Yes, if your national licence has the motorbike class and you carry an IDP with it. With a car-only licence you can't legally ride a scooter.</span></p></details>
     <details><summary><span class="ru">Подходит ли туристическая виза?</span><span class="en">Does a tourist visa work?</span></summary><p><span class="ru">Требования к визе могут отличаться в зависимости от её типа и правил отдела. После заявки мы проверим ваш случай и скажем до визита.</span><span class="en">Visa requirements can differ by visa type and office rules. After you apply, we check your case and tell you before the visit.</span></p></details>
     <details><summary><span class="ru">Сколько времени это займёт?</span><span class="en">How long does it take?</span></summary><p><span class="ru">Сам визит обычно около часа. Права выдают в тот же день.</span><span class="en">The visit itself usually takes about an hour. The licence is issued the same day.</span></p></details>
@@ -385,7 +389,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1p
       </div>
       <div class="f"><label for="height"><span class="ru">Рост, см</span><span class="en">Height, cm</span></label><input id="height" name="Рост, см" type="number" inputmode="numeric" min="120" max="230" required></div>
       <div class="f"><label for="blood"><span class="ru">Группа крови</span><span class="en">Blood type</span> <span class="opt"><span class="ru">(необязательно)</span><span class="en">(optional)</span></span></label>
-        <select id="blood" name="Группа крови"><option value="" data-ru="Не знаю" data-en="Don't know">Не знаю</option><option>O (I)</option><option>A (II)</option><option>B (III)</option><option>AB (IV)</option></select></div>
+        <select id="blood" name="Группа крови"><option value="" data-ru="Не знаю" data-en="Don't know">Не знаю</option><option>O (I) Rh+</option><option>O (I) Rh−</option><option>A (II) Rh+</option><option>A (II) Rh−</option><option>B (III) Rh+</option><option>B (III) Rh−</option><option>AB (IV) Rh+</option><option>AB (IV) Rh−</option></select></div>
       <div class="f full"><label for="address"><span class="ru">Адрес на Бали</span><span class="en">Address in Bali</span></label><input id="address" name="Адрес на Бали" autocomplete="off" data-ph-ru="Вилла, отель или район" data-ph-en="Villa, hotel or area" placeholder="Вилла, отель или район" required></div>
       <div class="f"><label for="date"><span class="ru">Дата визита</span><span class="en">Visit date</span></label><input id="date" name="Дата визита" type="date" required></div>
       <div class="f"><label for="time"><span class="ru">Время</span><span class="en">Time</span></label>
