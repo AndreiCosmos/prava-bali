@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Права на Бали</title>
+<meta name="claude:search" content="Двуязычный сайт (русский и английский) об оформлении индонезийских водительских прав SIM C для скутеров и SIM A для автомобилей на Бали. Объясняет категории, статус прав, где они действуют, как проходит визит в отдел выдачи прав и сколько это стоит. Внизу форма заявки с загрузкой фото паспорта, выбором категории, даты и времени визита, которая отправляет заявку на почту. Иллюстрация закатного Бали со скутером и храмовыми воротами.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230e5e6f%27/%3E%3Ccircle cx=%2744%27 cy=%2722%27 r=%2710%27 fill=%27%23ffd84d%27/%3E%3Ctext x=%2712%27 y=%2752%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2730%27 fill=%27%23fff%27%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a1d22);--ink:light-dark(#10262b,#eaf4f3);--soft:light-dark(#4b6266,#a9c3c2);
+--sea:light-dark(#0e5e6f,#0f6b7d);--sea2:light-dark(#e7f3f2,#10303a);--sun:#ff6f3c;--sunInk:light-dark(#c2410c,#ff9a6b);
+--line:light-dark(#d5e3e2,#24454c);--card:light-dark(#f4faf9,#0f2a31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Manrope,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em;font-weight:700}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:19px;line-height:1.25}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--sunInk)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+body.en .ru,body:not(.en) .en{display:none!important}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:none}
+.logo{font-family:Unbounded,sans-serif;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.logo b{color:var(--sun)}
+.links{display:flex;gap:18px;overflow-x:auto;flex:1;scrollbar-width:none}
+.links a{color:var(--soft);text-decoration:none;font-weight:600;white-space:nowrap;padding:10px 0}
+.links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.lang button{border:0;background:none;color:var(--soft);font:700 14px Manrope,sans-serif;min-width:48px;min-height:44px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--sea);color:#fff}
+@media(max-width:700px){.links{display:none}nav .wrap{justify-content:space-between}}
+/* hero */
+.hero{background:linear-gradient(180deg,#ffb38a 0%,#ff8a5c 38%,#f2685a 62%,#0e5e6f 62.1%,#0b4c5a 100%);color:#fff;padding:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:end;gap:24px;padding:clamp(28px,5vw,64px) max(5vw,16px) 0;max-width:1340px}
+.hero h1{color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.08)}
+.hero .lead{font-size:18px;max-width:34ch;color:#fff}
+.hero .txt{padding-bottom:clamp(28px,4vw,56px)}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:#fff;color:#0b4c5a;font-weight:700;text-decoration:none;font-size:17px;border:0;cursor:pointer}
+.cta:hover{background:#fff1e9}
+.cta.alt{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7);margin-left:8px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0 0;padding:0;list-style:none;font-weight:600}
+.facts li{display:flex;gap:8px;align-items:center}
+.facts li::before{content:"";width:9px;height:9px;border-radius:50%;background:#ffd84d;flex:none}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero{background:linear-gradient(180deg,#ffb38a 0%,#ff8a5c 30%,#f2685a 55%,#f2685a 70%,#0e5e6f 70.1%)}.hero .txt{padding-bottom:0}.hero svg{max-width:560px;margin:0 auto}}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start}
+.badge{width:84px;height:84px;border-radius:18px;background:var(--sea);color:#fff;display:grid;place-items:center;font:700 34px Unbounded,sans-serif}
+.cat.c .badge{background:var(--sun)}
+.cat .eq{display:inline-block;margin:0 0 10px;font-weight:700;color:var(--sunInk)}
+.cat ul{margin:0;padding-left:18px}
+.sub{margin-top:22px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.sub .row{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.3fr);gap:12px;padding:12px 16px;border-top:1px solid var(--line);align-items:center}
+.sub .row:first-child{border-top:0;background:var(--sea2);font-weight:700}
+.bar{height:10px;border-radius:5px;background:var(--sun)}
+.note{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.cats{grid-template-columns:1fr}.sub .row{grid-template-columns:70px minmax(0,1fr)}.sub .row>:nth-child(3){grid-column:1/-1}.cat{grid-template-columns:1fr}.badge{width:64px;height:64px;font-size:26px}}
+/* why */
+.alt-bg{background:var(--sea2)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
+.why div{background:var(--bg);border-radius:18px;padding:22px;border:1px solid var(--line)}
+.big{font:700 clamp(26px,3vw,34px)/1.1 Unbounded,sans-serif;color:var(--sea);display:block;margin-bottom:8px}
+:root[data-theme=dark] .big{color:#5fc4d4}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .big{color:#5fc4d4}}
+@media(max-width:860px){.why{grid-template-columns:1fr}}
+/* where */
+.where{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:20px}
+.tiers{display:grid;gap:12px}
+.tier{display:grid;grid-template-columns:16px minmax(0,1fr);gap:14px;padding:16px 18px;border-radius:16px;border:1px solid var(--line)}
+.tier i{width:16px;height:16px;border-radius:50%;margin-top:4px}
+.ok i{background:#1f9e74}.mid i{background:#f0b429}.no i{background:#c9cfd0}
+.tier b{display:block}
+@media(max-width:860px){.where{grid-template-columns:1fr}}
+/* steps */
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:s}
+.steps li{position:relative;padding:56px 14px 0 0}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:42px;height:42px;border-radius:50%;background:var(--sea);color:#fff;display:grid;place-items:center;font:700 17px Unbounded,sans-serif}
+.steps li::after{content:"";position:absolute;top:20px;left:48px;right:8px;height:3px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps li:last-child::before{background:var(--sun)}
+.steps b{display:block;margin-bottom:4px}
+@media(max-width:860px){.steps{grid-template-columns:1fr;gap:18px}.steps li{padding:2px 0 0 58px}.steps li::after{display:none}}
+.zone{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--sea2);margin-top:6px}
+/* price */
+.price{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.tag{background:var(--sea);color:#fff;border-radius:24px;padding:28px}
+.tag .amt{font:700 clamp(36px,5vw,54px)/1 Unbounded,sans-serif;display:block;margin:6px 0 4px}
+.tag .per{opacity:.9}
+.tag hr{border:0;border-top:1px solid rgba(255,255,255,.25);margin:20px 0}
+.pay{display:grid;gap:12px}
+.pay div{border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.need{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.need li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px}
+.need li::before{content:"✓";color:var(--sun);font-weight:700}
+@media(max-width:860px){.price{grid-template-columns:1fr}}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:700;font-size:17px;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--sun);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft)}
+/* form */
+.formband{background:linear-gradient(160deg,#0e5e6f,#0b4652);color:#fff}
+.formgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px}
+form{background:var(--bg);color:var(--ink);border-radius:24px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+.f{display:grid;gap:6px}.f.full{grid-column:1/-1}
+label,.lbl{font-weight:700;font-size:15px}
+.opt{font-weight:400;color:var(--soft);font-size:14px}
+input,select,textarea{font:16px Manrope,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:80px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.choice{display:flex;gap:10px;flex-wrap:wrap}
+.choice label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;min-height:48px;cursor:pointer;font-weight:600;background:var(--card)}
+.choice input{width:20px;height:20px;min-height:0;accent-color:var(--sun)}
+.drop{border:2px dashed var(--line);border-radius:16px;padding:18px;text-align:center;cursor:pointer;background:var(--card);display:grid;gap:8px;place-items:center}
+.drop:hover{border-color:var(--sun)}
+.drop img{max-height:160px;border-radius:10px}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.consent{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;font-weight:400;font-size:14px;color:var(--soft)}
+.consent input{width:22px;height:22px;min-height:0;accent-color:var(--sun);margin-top:2px}
+.submit{grid-column:1/-1;min-height:54px;border:0;border-radius:999px;background:var(--sun);color:#fff;font:700 17px Manrope,sans-serif;cursor:pointer}
+.submit:hover{filter:brightness(1.05)}
+.err{color:#d03a1b;font-size:14px;min-height:0}
+#done{grid-column:1/-1;border-radius:16px;padding:16px;background:var(--sea2);display:none}
+.secure{background:rgba(255,255,255,.1);border-radius:16px;padding:16px 18px;margin-top:18px}
+@media(max-width:860px){.formgrid{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+.mark{font-size:13px;color:var(--soft);margin-top:10px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">SIM <b>Bali</b></a>
+    <div class="links">
+      <a href="#cats"><span class="ru">Категории</span><span class="en">Classes</span></a>
+      <a href="#why"><span class="ru">Зачем</span><span class="en">Why</span></a>
+      <a href="#where"><span class="ru">Где действуют</span><span class="en">Where valid</span></a>
+      <a href="#how"><span class="ru">Как проходит</span><span class="en">How it works</span></a>
+      <a href="#price"><span class="ru">Цена</span><span class="en">Price</span></a>
+      <a href="#faq">FAQ</a>
+      <a href="#apply"><span class="ru">Заявка</span><span class="en">Apply</span></a>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="lang-ru" type="button" aria-pressed="true">RU</button>
+      <button id="lang-en" type="button" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <h1><span class="ru">Индонезийские права на Бали</span><span class="en">Indonesian driving licence in Bali</span></h1>
+      <p class="lead"><span class="ru">Категория C для скутеров и мотоциклов, категория A для машин. Один визит в отдел выдачи прав, около часа, права на руках в тот же день.</span><span class="en">Class C for scooters and motorbikes, class A for cars. One visit to the licensing office, about an hour, licence in hand the same day.</span></p>
+      <a class="cta" href="#apply"><span class="ru">Оставить заявку</span><span class="en">Apply now</span></a><a class="cta alt" href="#how"><span class="ru">Как это работает</span><span class="en">How it works</span></a>
+      <ul class="facts">
+        <li><span class="ru">Официальная пластиковая карта SIM</span><span class="en">Official plastic SIM card</span></li>
+        <li><span class="ru">Действуют по всей Индонезии</span><span class="en">Valid across Indonesia</span></li>
+        <li><span class="ru">Сопровождение на русском</span><span class="en">Support in Russian and English</span></li>
+      </ul>
+    </div>
+    <svg viewBox="0 0 640 460" role="img" aria-label="Bali sunset with a scooter, temple gate and a licence card">
+      <defs>
+        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#127487"/><stop offset="1" stop-color="#0b4c5a"/></linearGradient>
+        <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3f45"/><stop offset="1" stop-color="#23262b"/></linearGradient>
+        <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e5f1f6"/></linearGradient>
+      </defs>
+      <circle cx="420" cy="170" r="70" fill="#ffd84d"/>
+      <circle cx="420" cy="170" r="98" fill="#ffd84d" opacity=".25"/>
+      <path d="M150 300 L300 150 Q312 138 324 150 L470 300 Z" fill="#c4505a" opacity=".55"/>
+      <path d="M296 155 Q312 140 328 155 L318 168 Q312 160 306 168 Z" fill="#9c3d4a" opacity=".6"/>
+      <path d="M0 300 Q160 270 320 296 T640 290 L640 300 Z" fill="#a94a5a" opacity=".5"/>
+      <rect x="0" y="298" width="640" height="162" fill="url(#sea)"/>
+      <path d="M380 310 h120 M410 325 h70 M360 338 h40" stroke="#ffd84d" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+      <!-- split gate -->
+      <g fill="#3a1f2b">
+        <path d="M40 300 V220 h10 v-14 h8 v-16 h8 v-18 h8 v-20 h10 l2 -18 l2 18 v120 Z"/>
+        <path d="M150 300 V220 h-10 v-14 h-8 v-16 h-8 v-18 h-8 v-20 h-10 l-2 -18 l-2 18 v120 Z"/>
+        <rect x="30" y="296" width="132" height="8"/>
+      </g>
+      <!-- palm -->
+      <g fill="none" stroke="#2c1a22" stroke-linecap="round">
+        <path d="M585 300 Q575 220 598 140" stroke-width="9"/>
+        <path d="M598 140 q-50 -10 -80 20 M598 140 q-40 20 -60 60 M598 140 q30 -30 70 -20 M598 140 q40 10 50 50 M598 140 q-10 -40 -40 -55" stroke-width="7"/>
+      </g>
+      <!-- road -->
+      <path d="M0 460 L0 400 Q320 360 640 392 L640 460 Z" fill="url(#road)"/>
+      <path d="M40 430 h60 M170 418 h60 M300 410 h60 M430 410 h60 M560 416 h50" stroke="#f4f1ea" stroke-width="5" stroke-linecap="round"/>
+      <!-- scooter -->
+      <ellipse cx="330" cy="432" rx="130" ry="10" fill="#000" opacity=".25"/>
+      <g>
+        <circle cx="250" cy="410" r="30" fill="#1a1c20"/><circle cx="250" cy="410" r="13" fill="#9aa3ad"/>
+        <circle cx="410" cy="410" r="30" fill="#1a1c20"/><circle cx="410" cy="410" r="13" fill="#9aa3ad"/>
+        <path d="M228 392 Q232 350 290 350 L360 350 Q372 350 376 362 L392 392 Q330 402 228 392 Z" fill="#ff6f3c"/>
+        <path d="M240 388 Q250 366 290 364 L352 364 L366 388 Z" fill="#e0552a"/>
+        <path d="M282 344 Q300 330 352 334 Q362 336 358 348 L286 352 Z" fill="#1f2328"/>
+        <path d="M376 362 L398 300 Q402 290 412 292 L420 296 L400 378 Q396 396 384 396 Z" fill="#ff6f3c"/>
+        <path d="M398 300 L384 296 M404 296 l20 -10" stroke="#1f2328" stroke-width="6" stroke-linecap="round"/>
+        <rect x="416" y="300" width="16" height="10" rx="3" fill="#fff3b0"/>
+        <path d="M392 392 Q410 380 430 390" stroke="#e0552a" stroke-width="8" fill="none" stroke-linecap="round"/>
+      </g>
+      <!-- licence card -->
+      <g transform="rotate(-8 520 90)">
+        <rect x="455" y="40" width="160" height="100" rx="12" fill="#000" opacity=".15" transform="translate(6 8)"/>
+        <rect x="455" y="40" width="160" height="100" rx="12" fill="url(#card)"/>
+        <rect x="455" y="40" width="160" height="24" rx="12" fill="#0e5e6f"/>
+        <rect x="455" y="52" width="160" height="12" fill="#0e5e6f"/>
+        <text x="468" y="58" font-family="Unbounded, sans-serif" font-size="13" font-weight="700" fill="#fff">SIM C · A</text>
+        <rect x="468" y="76" width="34" height="44" rx="5" fill="#cfdde2"/>
+        <circle cx="485" cy="92" r="8" fill="#9fb4bb"/><path d="M473 118 q12 -16 24 0" fill="#9fb4bb"/>
+        <rect x="512" y="80" width="88" height="7" rx="3" fill="#9fb4bb"/>
+        <rect x="512" y="94" width="66" height="7" rx="3" fill="#c3d3d8"/>
+        <rect x="512" y="108" width="78" height="7" rx="3" fill="#c3d3d8"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<section class="band" id="cats">
+  <div class="wrap">
+    <h2><span class="ru">Какие категории бывают</span><span class="en">Which licence classes exist</span></h2>
+    <p><span class="ru">Индонезийские права называются SIM (Surat Izin Mengemudi). Иностранцы могут получить две категории, и они почти совпадают с российскими, только буквы переставлены.</span><span class="en">Indonesian licences are called SIM (Surat Izin Mengemudi). Foreigners can get two classes, and they map closely to the familiar international ones, just with the letters swapped.</span></p>
+    <div class="cats">
+      <div class="cat c">
+        <div class="badge">C</div>
+        <div>
+          <h3><span class="ru">SIM C: скутеры и мотоциклы</span><span class="en">SIM C: scooters and motorbikes</span></h3>
+          <span class="eq"><span class="ru">≈ российская категория A</span><span class="en">≈ category A in Russia and Europe</span></span>
+          <ul>
+            <li><span class="ru">Мотоциклы и скутеры с двигателем до 250 см³</span><span class="en">Motorbikes and scooters up to 250 cc</span></li>
+            <li><span class="ru">Покрывает почти все прокатные байки острова: Scoopy, Vario, NMax, PCX</span><span class="en">Covers nearly every rental bike on the island: Scoopy, Vario, NMax, PCX</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="cat">
+        <div class="badge">A</div>
+        <div>
+          <h3><span class="ru">SIM A: легковые машины</span><span class="en">SIM A: passenger cars</span></h3>
+          <span class="eq"><span class="ru">≈ российская категория B</span><span class="en">≈ category B in Russia and Europe</span></span>
+          <ul>
+            <li><span class="ru">Легковые автомобили и небольшие минивэны до 3,5 т</span><span class="en">Cars and small vans up to 3.5 t</span></li>
+            <li><span class="ru">Нужна, если вы берёте машину в аренду или ездите на своей</span><span class="en">Needed if you rent a car or drive your own</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="sub" role="table" aria-label="SIM C subclasses">
+      <div class="row" role="row"><span role="columnheader"><span class="ru">Подкатегория</span><span class="en">Subclass</span></span><span role="columnheader"><span class="ru">Объём двигателя</span><span class="en">Engine size</span></span><span role="columnheader"><span class="ru">Кому доступна</span><span class="en">Who can get it</span></span></div>
+      <div class="row" role="row"><b>C</b><span><span class="ru">до 250 см³</span><span class="en">up to 250 cc</span><div class="bar" style="width:33%"></div></span><span><span class="ru">с 17 лет, сразу</span><span class="en">from 17, straight away</span></span></div>
+      <div class="row" role="row"><b>C I</b><span><span class="ru">250–500 см³</span><span class="en">250–500 cc</span><div class="bar" style="width:66%"></div></span><span><span class="ru">с 18 лет и через 12 месяцев с SIM C</span><span class="en">from 18, after 12 months holding SIM C</span></span></div>
+      <div class="row" role="row"><b>C II</b><span><span class="ru">больше 500 см³</span><span class="en">over 500 cc</span><div class="bar" style="width:100%"></div></span><span><span class="ru">с 19 лет и через 12 месяцев с SIM C I</span><span class="en">from 19, after 12 months holding SIM C I</span></span></div>
+    </div>
+    <p class="mark"><span class="ru">Деление на C, C I и C II введено правилами полиции Индонезии (Perpol № 5/2021). Для большого байка сразу права не получить, нужно начинать с SIM C.</span><span class="en">The C, C I and C II split comes from Indonesian police regulation Perpol No. 5/2021. You can't start with a big-bike licence: everyone begins with SIM C.</span></p>
+  </div>
+</section>
+
+<section class="band alt-bg" id="why">
+  <div class="wrap">
+    <h2><span class="ru">Зачем оформлять права на Бали</span><span class="en">Why get a licence in Bali</span></h2>
+    <p><span class="ru">Закон Индонезии требует, чтобы у каждого, кто ведёт машину или байк, были права нужной категории (закон № 22/2009, статья 77). Международное удостоверение работает только вместе с вашими национальными правами, и только если в них есть нужная категория.</span><span class="en">Indonesian law requires every driver or rider to hold a licence for the vehicle class (Law No. 22/2009, Article 77). An International Driving Permit only works together with your national licence, and only if that licence has the right class.</span></p>
+    <div class="why">
+      <div><span class="big"><span class="ru">до 1 млн IDR</span><span class="en">up to IDR 1M</span></span><span class="ru">штраф за езду без прав, или арест до 4 месяцев (статья 281). Если права есть, но не с собой, штраф до 250 000 IDR (статья 288).</span><span class="en">fine for riding without a licence, or up to 4 months' detention (Article 281). Having one but not carrying it: up to IDR 250,000 (Article 288).</span></div>
+      <div><span class="big"><span class="ru">Страховка</span><span class="en">Insurance</span></span><span class="ru">Туристические полисы часто отказывают в выплате после ДТП, если у водителя не было действующих прав нужной категории. Проверьте условия своего полиса.</span><span class="en">Travel insurers often refuse to pay after a crash if the rider had no valid licence for that class. Check your own policy terms.</span></div>
+      <div><span class="big"><span class="ru">Нет категории A?</span><span class="en">No bike class?</span></span><span class="ru">Если в российских правах только B, то ни они, ни международное удостоверение не дают права ездить на скутере. SIM C решает это за один визит.</span><span class="en">If your home licence has only the car class, neither it nor an IDP lets you ride a scooter here. SIM C fixes that in one visit.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="where">
+  <div class="wrap">
+    <h2><span class="ru">Статус и где действуют</span><span class="en">Status and where they're valid</span></h2>
+    <div class="where">
+      <div>
+        <p><span class="ru">Это настоящие индонезийские права, а не временная справка. Их выдаёт отдел выдачи прав полиции Индонезии (Satpas), с вашими отпечатками и фото, в виде пластиковой карты.</span><span class="en">This is a real Indonesian licence, not a temporary paper. It is issued by the Indonesian police licensing unit (Satpas), with your fingerprints and photo, as a plastic card.</span></p>
+        <p><span class="ru">Обычный срок индонезийских прав 5 лет. Для иностранцев срок может зависеть от визы или вида на жительство (KITAS). Точный срок уточняем до визита.</span><span class="en">Indonesian licences normally run 5 years. For foreigners the term may depend on your visa or stay permit (KITAS). We confirm the exact term before your visit.</span></p>
+        <p class="mark"><span class="ru">Источники расходятся в том, как срок прав иностранца связан с визой, поэтому здесь нет точной цифры.</span><span class="en">Sources differ on how a foreigner's licence term ties to the visa, so no exact figure is given here.</span></p>
+      </div>
+      <div class="tiers">
+        <div class="tier ok"><i></i><div><b><span class="ru">Вся Индонезия</span><span class="en">All of Indonesia</span></b><span class="ru">Бали, Ломбок, Ява, Гили и остальные острова.</span><span class="en">Bali, Lombok, Java, the Gilis and every other island.</span></div></div>
+        <div class="tier mid"><i></i><div><b><span class="ru">8 стран АСЕАН</span><span class="en">8 ASEAN countries</span></b><span class="ru">Таиланд, Вьетнам, Малайзия, Сингапур, Филиппины, Лаос, Мьянма, Бруней признают права Индонезии с 1 июня 2025 года. У каждой страны свои условия: например, в Малайзии нужно ещё международное удостоверение, в Сингапуре права действуют 12 месяцев.</span><span class="en">Thailand, Vietnam, Malaysia, Singapore, the Philippines, Laos, Myanmar and Brunei recognise Indonesian licences since 1 June 2025. Each sets its own rules: Malaysia also wants an IDP, Singapore accepts it for 12 months.</span></div></div>
+        <div class="tier no"><i></i><div><b><span class="ru">Россия, Европа и другие страны</span><span class="en">Russia, Europe and elsewhere</span></b><span class="ru">Полиция Индонезии сообщает, что в Европе, Америке, Японии и Австралии эти права пока не признаются. Ваши домашние права они не заменяют.</span><span class="en">Indonesian police say these licences aren't yet recognised in Europe, the Americas, Japan or Australia. They don't replace your home licence.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt-bg" id="how">
+  <div class="wrap">
+    <h2><span class="ru">Как проходит оформление</span><span class="en">How it works</span></h2>
+    <p><span class="ru">Вы оставляете заявку, мы заранее готовим анкеты и записываем вас на удобный день. В отделе выдачи прав в Денпасаре вы проходите по зонам, вас вызывают по имени. Обычно весь визит занимает около часа.</span><span class="en">You apply, we prepare the forms in advance and book a day that suits you. At the licensing office in Denpasar you move through numbered zones and are called by name. The whole visit usually takes about an hour.</span></p>
+    <ol class="steps">
+      <li><b><span class="ru">Заявка</span><span class="en">Application</span></b><span class="ru">Фото паспорта, рост, адрес на Бали, категория, дата визита.</span><span class="en">Passport photo, height, Bali address, class, visit date.</span></li>
+      <li><b><span class="ru">Приезд</span><span class="en">Arrival</span></b><span class="ru">Satpas Polresta Denpasar, приём с 8:30. Возьмите оригинал паспорта.</span><span class="en">Satpas Polresta Denpasar, from 8:30. Bring your original passport.</span></li>
+      <li><b><span class="ru">Отпечатки и фото</span><span class="en">Fingerprints and photo</span></b><span class="ru">Ждёте, пока вызовут по имени, и проходите в кабинку.</span><span class="en">Wait to be called by name, then step into the booth.</span><br><span class="zone"><span class="ru">зона 3</span><span class="en">zone 3</span></span></li>
+      <li><b><span class="ru">Анкеты</span><span class="en">Forms</span></b><span class="ru">Отдаёте документы, которые вам вернули после фото.</span><span class="en">Hand in the papers you get back after the photo.</span><br><span class="zone"><span class="ru">зона 5</span><span class="en">zone 5</span></span></li>
+      <li><b><span class="ru">Права на руках</span><span class="en">Licence in hand</span></b><span class="ru">Вас снова вызывают по имени и выдают карту. Затем оплата.</span><span class="en">You're called by name again and receive the card. Then payment.</span><br><span class="zone"><span class="ru">зона 7, затем 4</span><span class="en">zone 7, then 4</span></span></li>
+    </ol>
+    <p class="mark"><span class="ru">Порядок зон описан по опыту недавних визитов и может меняться в отделе. Мы подскажем всё на месте.</span><span class="en">The zone order reflects recent visits and may change at the office. We'll guide you on the day.</span></p>
+  </div>
+</section>
+
+<section class="band" id="price">
+  <div class="wrap price">
+    <div class="tag">
+      <span class="ru">Стоимость оформления</span><span class="en">Service price</span>
+      <span class="amt">2 200 000 IDR</span>
+      <span class="per"><span class="ru">за каждую категорию. Обе категории (C и A): 4 400 000 IDR.</span><span class="en">per class. Both classes (C and A): IDR 4,400,000.</span></span>
+      <hr>
+      <div class="pay">
+        <div><b><span class="ru">Наличными</span><span class="en">Cash</span></b><br><span class="ru">Оплата на месте в 11:00.</span><span class="en">Paid on site at 11:00.</span></div>
+        <div><b><span class="ru">Переводом</span><span class="en">Bank transfer</span></b><br><span class="ru">Можно оплатить до 11:00.</span><span class="en">Can be paid before 11:00.</span></div>
+      </div>
+    </div>
+    <div>
+      <h2><span class="ru">Что понадобится</span><span class="en">What you'll need</span></h2>
+      <ul class="need">
+        <li><span class="ru">Фото главной страницы паспорта</span><span class="en">Photo of your passport's main page</span></li>
+        <li><span class="ru">Ваш рост в сантиметрах</span><span class="en">Your height in centimetres</span></li>
+        <li><span class="ru">Группа крови, если знаете (необязательно)</span><span class="en">Blood type, if you know it (optional)</span></li>
+        <li><span class="ru">Любой адрес проживания на Бали</span><span class="en">Any place you're staying in Bali</span></li>
+        <li><span class="ru">Нужная категория: C, A или обе</span><span class="en">The class you need: C, A or both</span></li>
+        <li><span class="ru">Оригинал паспорта в день визита</span><span class="en">Your original passport on the day</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band alt-bg" id="faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <details><summary><span class="ru">Можно ли просто ездить по международному удостоверению?</span><span class="en">Can I just ride on an International Driving Permit?</span></summary><p><span class="ru">Да, если у вас есть национальные права с открытой категорией A и к ним международное удостоверение. Если в правах только B, ездить на скутере по ним нельзя.</span><span class="en">Yes, if your national licence has the motorbike class and you carry an IDP with it. With a car-only licence you can't legally ride a scooter.</span></p></details>
+    <details><summary><span class="ru">Подходит ли туристическая виза?</span><span class="en">Does a tourist visa work?</span></summary><p><span class="ru">Требования к визе могут отличаться в зависимости от её типа и правил отдела. После заявки мы проверим ваш случай и скажем до визита.</span><span class="en">Visa requirements can differ by visa type and office rules. After you apply, we check your case and tell you before the visit.</span></p></details>
+    <details><summary><span class="ru">Сколько времени это займёт?</span><span class="en">How long does it take?</span></summary><p><span class="ru">Сам визит обычно около часа. Права выдают в тот же день.</span><span class="en">The visit itself usually takes about an hour. The licence is issued the same day.</span></p></details>
+    <details><summary><span class="ru">Я не знаю свою группу крови</span><span class="en">I don't know my blood type</span></summary><p><span class="ru">Ничего страшного, это поле необязательное.</span><span class="en">That's fine, the field is optional.</span></p></details>
+    <details><summary><span class="ru">У меня большой байк, больше 250 см³</span><span class="en">My bike is over 250 cc</span></summary><p><span class="ru">Для него нужна SIM C I, а её выдают только через 12 месяцев после SIM C. Начать всё равно нужно с SIM C.</span><span class="en">That needs SIM C I, which is issued only 12 months after SIM C. You still start with SIM C.</span></p></details>
+    <details><summary><span class="ru">Это государственный сервис?</span><span class="en">Is this a government service?</span></summary><p><span class="ru">Нет. Мы частный сервис, который помогает с подготовкой и сопровождает вас на визите. Сами права выдаёт полиция Индонезии.</span><span class="en">No. We're a private service that prepares your paperwork and guides you through the visit. The licence itself is issued by the Indonesian police.</span></p></details>
+  </div>
+</section>
+
+<section class="band formband" id="apply">
+  <div class="wrap formgrid">
+    <div>
+      <h2 style="color:#fff"><span class="ru">Заявка на права</span><span class="en">Licence application</span></h2>
+      <p><span class="ru">Заполните форму, и мы свяжемся с вами, подтвердим дату и время визита и подскажем, что взять с собой.</span><span class="en">Fill in the form and we'll get in touch to confirm your visit date and time and tell you what to bring.</span></p>
+      <p><span class="ru">Приём в отделе обычно с 8:30 до 11:00, поэтому выберите время в этом промежутке.</span><span class="en">The office usually receives applicants from 8:30 to 11:00, so pick a time in that window.</span></p>
+      <div class="secure"><span class="ru">Фото паспорта нужно только для оформления ваших прав и больше ни для чего не используется.</span><span class="en">Your passport photo is needed only to arrange your licence and is used for nothing else.</span></div>
+    </div>
+    <form id="f" action="https://formsubmit.co/promtologia@gmail.com" method="POST" enctype="multipart/form-data" novalidate>
+      <input type="hidden" name="_subject" value="Заявка на права Бали">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://andreicosmos.github.io/prava-bali/thanks.html">
+      <input type="hidden" name="Язык сайта" id="lang-field" value="ru">
+      <input type="text" name="_honey" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <div class="f"><label for="name"><span class="ru">Имя и фамилия (как в паспорте)</span><span class="en">Full name (as in passport)</span></label><input id="name" name="Имя" autocomplete="name" required></div>
+      <div class="f"><label for="phone"><span class="ru">Телефон / WhatsApp</span><span class="en">Phone / WhatsApp</span></label><input id="phone" name="Телефон / WhatsApp" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="f full"><label for="email">Email <span class="opt"><span class="ru">(необязательно)</span><span class="en">(optional)</span></span></label><input id="email" name="Email" type="email" autocomplete="email"></div>
+      <div class="f full">
+        <span class="lbl"><span class="ru">Категория</span><span class="en">Class</span></span>
+        <div class="choice" role="radiogroup">
+          <label><input type="radio" name="Категория" id="cat-c" value="C" checked><span class="ru">C · скутер</span><span class="en">C · scooter</span></label>
+          <label><input type="radio" name="Категория" id="cat-a" value="A"><span class="ru">A · машина</span><span class="en">A · car</span></label>
+          <label><input type="radio" name="Категория" id="cat-ca" value="C+A"><span class="ru">Обе</span><span class="en">Both</span></label>
+        </div>
+        <span class="note" id="sum"></span>
+      </div>
+      <div class="f full">
+        <span class="lbl"><span class="ru">Фото паспорта (главная страница)</span><span class="en">Passport photo (main page)</span></span>
+        <label class="drop" for="passport-file" id="drop">
+          <input id="passport-file" name="attachment" type="file" accept="image/*,.pdf">
+          <img id="prev" alt="" hidden>
+          <span id="dropTxt"><span class="ru">Нажмите или перетащите фото сюда</span><span class="en">Tap or drop a photo here</span></span>
+        </label>
+      </div>
+      <div class="f"><label for="height"><span class="ru">Рост, см</span><span class="en">Height, cm</span></label><input id="height" name="Рост, см" type="number" inputmode="numeric" min="120" max="230" required></div>
+      <div class="f"><label for="blood"><span class="ru">Группа крови</span><span class="en">Blood type</span> <span class="opt"><span class="ru">(необязательно)</span><span class="en">(optional)</span></span></label>
+        <select id="blood" name="Группа крови"><option value="" data-ru="Не знаю" data-en="Don't know">Не знаю</option><option>O (I)</option><option>A (II)</option><option>B (III)</option><option>AB (IV)</option></select></div>
+      <div class="f full"><label for="address"><span class="ru">Адрес на Бали</span><span class="en">Address in Bali</span></label><input id="address" name="Адрес на Бали" autocomplete="off" data-ph-ru="Вилла, отель или район" data-ph-en="Villa, hotel or area" placeholder="Вилла, отель или район" required></div>
+      <div class="f"><label for="date"><span class="ru">Дата визита</span><span class="en">Visit date</span></label><input id="date" name="Дата визита" type="date" required></div>
+      <div class="f"><label for="time"><span class="ru">Время</span><span class="en">Time</span></label>
+        <select id="time" name="Время визита"><option>08:30</option><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option></select></div>
+      <div class="f full"><label for="comment"><span class="ru">Комментарий</span><span class="en">Comment</span> <span class="opt"><span class="ru">(необязательно)</span><span class="en">(optional)</span></span></label><textarea id="comment" name="Комментарий"></textarea></div>
+      <label class="consent f full" for="consent"><input type="checkbox" id="consent" name="Согласие на обработку данных" value="да"><span><span class="ru">Я согласен(на) на обработку моих персональных данных, включая фото паспорта, для оформления водительских прав. Данные передаются только тем, кто участвует в оформлении прав, через сервис отправки заявок FormSubmit.</span><span class="en">I agree to the processing of my personal data, including my passport photo, to arrange my driving licence. Data is shared only with those involved in arranging the licence, via the FormSubmit form service.</span></span></label>
+      <div class="err full f" id="err" role="alert"></div>
+      <button class="submit" id="send" type="submit"><span class="ru">Отправить заявку</span><span class="en">Send application</span></button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="ru">SIM Bali — частный сервис помощи с оформлением водительских прав Индонезии. Не является полицией или государственным органом Индонезии. Права выдаёт отдел выдачи прав полиции Индонезии (Satpas). Сведения о законах приведены по открытым источникам на декабрь 2026 года.</span>
+    <span class="en">SIM Bali is a private service that helps with Indonesian driving licences. It is not the police or any Indonesian government body. Licences are issued by the Indonesian police licensing unit (Satpas). Legal information is based on public sources as of December 2026.</span>
+  </div>
+</footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const ERR = {
+    ru:{name:'Укажите имя',phone:'Укажите телефон или WhatsApp',height:'Укажите рост',address:'Укажите адрес на Бали',date:'Выберите дату визита',passport:'Добавьте фото паспорта',big:'Файл больше 10 МБ, уменьшите фото',consent:'Нужно согласие на обработку данных',email:'Проверьте email'},
+    en:{name:'Enter your name',phone:'Enter a phone or WhatsApp number',height:'Enter your height',address:'Enter your Bali address',date:'Pick a visit date',passport:'Add a passport photo',big:'File is over 10 MB, please use a smaller photo',consent:'Please agree to data processing',email:'Check your email'}
+  };
+  const SUM = {ru:{C:'2 200 000 IDR',A:'2 200 000 IDR','C+A':'4 400 000 IDR'},en:{C:'IDR 2,200,000',A:'IDR 2,200,000','C+A':'IDR 4,400,000'}};
+  let lang = 'ru';
+  const setLang = l => {
+    lang = l;
+    document.body.classList.toggle('en', l === 'en');
+    document.documentElement.lang = l;
+    $('lang-ru').setAttribute('aria-pressed', l === 'ru');
+    $('lang-en').setAttribute('aria-pressed', l === 'en');
+    document.querySelectorAll('[data-ph-ru]').forEach(e => e.placeholder = e.dataset['ph' + (l === 'en' ? 'En' : 'Ru')]);
+    document.querySelectorAll('option[data-ru]').forEach(o => o.textContent = o.dataset[l]);
+    showSum();
+    if ($('err').textContent) check();
+    try { localStorage.setItem('simbali-lang', l); } catch (e) {}
+  };
+  const showSum = () => {
+    const c = document.querySelector('input[name="Категория"]:checked')?.value || 'C';
+    $('sum').textContent = (lang === 'en' ? 'Price: ' : 'Стоимость: ') + SUM[lang][c];
+  };
+  document.querySelectorAll('input[name="Категория"]').forEach(r => r.addEventListener('change', showSum));
+  $('lang-ru').onclick = () => setLang('ru');
+  $('lang-en').onclick = () => setLang('en');
+
+  // date: earliest tomorrow, local
+  const d = new Date(); d.setDate(d.getDate() + 1);
+  const p = n => String(n).padStart(2, '0');
+  $('date').min = `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+
+  // passport preview
+  const file = $('passport-file');
+  file.addEventListener('change', () => {
+    const f = file.files[0];
+    const img = $('prev');
+    if (f && f.type.startsWith('image/')) { img.src = URL.createObjectURL(f); img.hidden = false; }
+    else img.hidden = true;
+    $('dropTxt').textContent = f ? f.name : '';
+  });
+  const drop = $('drop');
+  ['dragover','dragenter'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.style.borderColor = 'var(--sun)'; }));
+  drop.addEventListener('dragleave', () => drop.style.borderColor = '');
+  drop.addEventListener('drop', e => {
+    e.preventDefault(); drop.style.borderColor = '';
+    if (e.dataTransfer.files.length) { file.files = e.dataTransfer.files; file.dispatchEvent(new Event('change')); }
+  });
+
+  const check = () => {
+    const bad = [];
+    ['name','phone','height','address','date'].forEach(k => { if (!$(k).value.trim()) bad.push(k); });
+    if ($('email').value && !$('email').checkValidity()) bad.push('email');
+    if (!file.files.length) bad.push('passport');
+    else if (file.files[0].size > 10 * 1024 * 1024) bad.push('big');
+    if (!$('consent').checked) bad.push('consent');
+    $('err').textContent = bad.map(k => ERR[lang][k]).join(' · ');
+    return !bad.length;
+  };
+  $('f').addEventListener('submit', e => {
+    if (!check()) { e.preventDefault(); return; }
+    $('lang-field').value = lang;
+    $('send').disabled = true;
+    $('send').textContent = lang === 'en' ? 'Sending…' : 'Отправляем…';
+  });
+
+  addEventListener('pageshow', () => { $('send').disabled = false; });
+  let saved = null;
+  try { saved = localStorage.getItem('simbali-lang'); } catch (e) {}
+  setLang(saved || ((navigator.language || '').startsWith('en') ? 'en' : 'ru'));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
