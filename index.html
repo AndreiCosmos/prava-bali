@@ -461,6 +461,33 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1p
     if (e.dataTransfer.files.length) { file.files = e.dataTransfer.files; file.dispatchEvent(new Event('change')); }
   });
 
+  // Адрес веб-приложения Google Apps Script (таблица заявок). Пусто = отправка через FormSubmit.
+  const SCRIPT_URL = '';
+  const shrink = f => new Promise((res, rej) => {
+    if (!f.type.startsWith('image/')) {
+      const r = new FileReader(); r.onload = () => res({ data: String(r.result).split(',')[1], type: f.type || 'application/pdf' }); r.onerror = rej; r.readAsDataURL(f); return;
+    }
+    const img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, 2000 / Math.max(img.width, img.height));
+      const c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      res({ data: c.toDataURL('image/jpeg', 0.85).split(',')[1], type: 'image/jpeg' });
+    };
+    img.onerror = rej; img.src = URL.createObjectURL(f);
+  });
+  const sendToSheet = async () => {
+    const f = file.files[0];
+    const pic = f ? await shrink(f) : null;
+    const body = new URLSearchParams({
+      name: $('name').value, phone: $('phone').value, email: $('email').value,
+      cat: document.querySelector('input[name="Категория"]:checked')?.value || '',
+      height: $('height').value, blood: $('blood').value, address: $('address').value,
+      date: $('date').value, time: $('time').value, comment: $('comment').value, lang, hp: $('hp').value,
+      fileData: pic ? pic.data : '', fileType: pic ? pic.type : ''
+    });
+    await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body });
+  };
   const check = () => {
     const bad = [];
     ['name','phone','height','address','date'].forEach(k => { if (!$(k).value.trim()) bad.push(k); });
@@ -476,6 +503,13 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1p
     $('lang-field').value = lang;
     $('send').disabled = true;
     $('send').textContent = lang === 'en' ? 'Sending…' : 'Отправляем…';
+    if (!SCRIPT_URL) return; // запасной путь: обычная отправка через FormSubmit
+    e.preventDefault();
+    sendToSheet().then(() => { location.href = 'thanks.html'; }).catch(() => {
+      $('send').disabled = false;
+      $('send').textContent = lang === 'en' ? 'Send application' : 'Отправить заявку';
+      $('err').textContent = lang === 'en' ? 'Could not send. Check your connection and try again.' : 'Не получилось отправить. Проверьте интернет и попробуйте ещё раз.';
+    });
   });
 
   addEventListener('pageshow', () => { $('send').disabled = false; });
