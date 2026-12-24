@@ -47,6 +47,7 @@ nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);ma
 @media(max-width:860px){.grid{grid-template-columns:1fr}}
 figure{margin:0;position:relative;border-radius:20px;overflow:hidden;container-type:inline-size;background:var(--card)}
 figure img{display:block;width:100%;height:auto}
+.pic{position:relative;container-type:inline-size}
 figcaption{padding:12px 16px;font-size:15px;color:var(--soft);background:var(--card)}
 .tag{position:absolute;display:grid;place-items:center;background:#fff;color:#10262b;border-radius:999px;font:800 6.4cqw/1 Manrope,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.25);text-align:center;padding:0 4%}
 .tag::before{content:"";width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--sun);position:absolute;left:5%}
@@ -101,10 +102,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset
 <section class="band">
   <div class="wrap grid">
     <figure>
+      <div class="pic">
       <img src="img/map.jpg" width="1062" height="1035" alt="Спутниковая карта района отдела выдачи прав в Денпасаре с маршрутом подъезда и пешим путём до входа">
       <span class="pin" style="left:78%;top:24%"><span class="ru">Поворот с главной дороги</span><span class="en">Turn off the main road</span></span>
       <span class="pin" style="left:52%;top:47%"><span class="ru">Парковка</span><span class="en">Parking</span></span>
       <span class="pin down" style="left:30%;top:88%"><span class="ru">Вход в Satpas</span><span class="en">Satpas entrance</span></span>
+      </div>
       <ul class="legend">
         <li><i style="background:#f4d03f"></i><span class="ru">Подъезд на байке или машине по маленькой улочке</span><span class="en">Ride or drive in along the small side street</span></li>
         <li><i class="pinic"></i><span class="ru">Парковка</span><span class="en">Parking</span></li>
@@ -135,18 +138,24 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset
     <p><span class="ru">Синее здание с большими стеклянными дверями и лестницей. Заходите внутрь через центральный вход.</span><span class="en">A blue building with big glass doors and steps. Go in through the main entrance.</span></p>
     <div class="photos">
       <figure>
+        <div class="pic">
         <img src="img/entrance-1.jpg" width="720" height="1280" loading="lazy" alt="Подход к синему зданию отдела выдачи прав со стрелкой к входу">
         <span class="tag" style="left:19.4%;top:23.4%;width:77.8%;height:9.5%"><span class="ru">Вход здесь</span><span class="en">Entrance here</span></span>
+        </div>
         <figcaption><span class="ru">Идёте от парковки к синему зданию</span><span class="en">Walk from the parking to the blue building</span></figcaption>
       </figure>
       <figure>
+        <div class="pic">
         <img src="img/entrance-2.jpg" width="960" height="1280" loading="lazy" alt="Лестница и стеклянные двери входа со стрелкой">
         <span class="tag" style="left:26%;top:23.7%;width:55.4%;height:10.6%"><span class="ru">Заходите сюда</span><span class="en">Go in here</span></span>
+        </div>
         <figcaption><span class="ru">Поднимаетесь по лестнице к стеклянным дверям</span><span class="en">Up the steps to the glass doors</span></figcaption>
       </figure>
       <figure>
+        <div class="pic">
         <img src="img/entrance-3.jpg" width="720" height="1280" loading="lazy" alt="Стеклянные двери входа в отдел выдачи прав">
         <span class="tag" style="left:5.6%;top:67.5%;width:84%;height:9.7%"><span class="ru">Вход внутрь</span><span class="en">Way in</span></span>
+        </div>
         <figcaption><span class="ru">Центральный вход в отдел выдачи прав</span><span class="en">Main entrance to the licensing office</span></figcaption>
       </figure>
     </div>
