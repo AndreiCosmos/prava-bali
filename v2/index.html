@@ -36,7 +36,9 @@ nav .wrap{display:flex;align-items:center;gap:18px;padding:8px max(5vw,16px);max
 .lang{display:flex;background:rgba(255,255,255,.1);border-radius:12px;padding:3px;flex:none}
 .lang button{border:0;background:none;color:#cfe3d6;font:700 14px Rubik,sans-serif;min-width:46px;min-height:40px;border-radius:9px;cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--sun);color:var(--jungle)}
-@media(max-width:760px){.links{display:none}nav .wrap{justify-content:space-between}}
+.links a{flex:none}
+.burger{display:none;align-items:center;justify-content:center;width:46px;height:44px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:none;color:#fff;font-size:22px;cursor:pointer;flex:none;margin-left:auto}
+@media(max-width:1180px){nav .wrap{position:relative}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--jungle);padding:4px max(5vw,16px) 14px;border-bottom:1px solid rgba(255,255,255,.18);box-shadow:0 12px 24px rgba(0,0,0,.18);justify-content:flex-start;overflow:visible}.links.open{display:flex}.links a{padding:13px 0;border-top:1px solid rgba(255,255,255,.18);font-size:17px}.links a:first-child{border-top:0}.burger{display:inline-flex}}
 .hero{background:var(--jungle);color:#fff;padding:0;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:20px;padding:clamp(28px,5vw,60px) max(5vw,16px) 0;max-width:1260px}
 .hero h1{color:#fff}
@@ -137,7 +139,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);background:va
 <nav>
   <div class="wrap">
     <a class="logo" href="#top">SIM <b>Bali</b></a>
-    <div class="links">
+    <div class="links" id="links">
       <a href="#cats"><span class="ru">Категории</span><span class="en">Classes</span></a>
       <a href="#why"><span class="ru">Зачем</span><span class="en">Why</span></a>
       <a href="#where"><span class="ru">Где действуют</span><span class="en">Where valid</span></a>
@@ -146,6 +148,7 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);background:va
       <a href="#faq">FAQ</a>
       <a href="#apply"><span class="ru">Заявка</span><span class="en">Apply</span></a>
     </div>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button>
     <div class="lang" role="group" aria-label="Language">
       <button id="lang-ru" type="button" aria-pressed="true">RU</button>
       <button id="lang-en" type="button" aria-pressed="false">EN</button>
@@ -429,6 +432,9 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);background:va
     $('sum').textContent = (lang === 'en' ? 'Price: ' : 'Стоимость: ') + SUM[lang][c];
   };
   document.querySelectorAll('input[name="Категория"]').forEach(r => r.addEventListener('change', showSum));
+  const burger = $('burger'), links = $('links');
+  burger.onclick = () => { const o = links.classList.toggle('open'); burger.setAttribute('aria-expanded', o); burger.textContent = o ? '✕' : '☰'; };
+  links.addEventListener('click', e => { if (e.target.closest('a')) { links.classList.remove('open'); burger.setAttribute('aria-expanded', false); burger.textContent = '☰'; } });
   $('lang-ru').onclick = () => setLang('ru');
   $('lang-en').onclick = () => setLang('en');
 
