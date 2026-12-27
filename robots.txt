@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Disallow: /v2/
-Disallow: /thanks.html
+Disallow: /prava-bali/v2/
+Disallow: /prava-bali/thanks.html
 
-Sitemap: https://andreicosmos.github.io/prava-bali/sitemap.xml
+Sitemap: https://pravabali.ru/sitemap.xml
